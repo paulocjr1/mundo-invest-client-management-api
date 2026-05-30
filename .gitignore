@@ -1,0 +1,24 @@
+# Ambiente virtual
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Pytest
+.pytest_cache/
+
+# Banco local
+*.db
+
+# Variáveis de ambiente
+.env
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
